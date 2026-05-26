@@ -1,0 +1,55 @@
+{
+  "name": "translio",
+  "displayName": "Translio - AI Translation",
+  "version": "1.0.0",
+  "description": "Instantly translate selected text powered by DeepL AI",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "framer-motion": "^11.2.0",
+    "plasmo": "0.90.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@types/node": "^20.11.5",
+    "@types/react": "18.2.55",
+    "@types/react-dom": "18.2.19",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "typescript": "5.3.3"
+  },
+  "manifest": {
+    "host_permissions": [
+      "https://api-free.deepl.com/*",
+      "https://api.deepl.com/*"
+    ],
+    "permissions": [
+      "storage",
+      "contextMenus",
+      "activeTab"
+    ],
+    "commands": {
+      "translate-selection": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+T",
+          "mac": "Command+Shift+T"
+        },
+        "description": "Translate selected text"
+      },
+      "reopen-popup": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+Y",
+          "mac": "Command+Shift+Y"
+        },
+        "description": "Reopen last translation popup"
+      }
+    }
+  }
+}
